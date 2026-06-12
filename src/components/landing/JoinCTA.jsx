@@ -1,0 +1,38 @@
+import { Twitter, MessageCircle, Send } from "lucide-react";
+
+export function JoinCTA() {
+  return (
+    <section id="community" className="px-4 sm:px-6 lg:px-4 xl:px-8 2xl:px-0 py-12 2xl:py-16">
+      <div
+        id="join"
+        className="mx-auto max-w-xl sm:max-w-3xl lg:max-w-5xl xl:max-w-6xl 2xl:max-w-[100rem] rounded-3xl bg-gradient-to-br from-[oklch(0.4_0.08_255)] to-[oklch(0.28_0.06_255)] px-6 sm:px-10 lg:px-12 2xl:px-16 py-12 sm:py-16 2xl:py-20 text-center text-white">
+      
+        <span className="text-xs 2xl:text-sm font-medium tracking-[0.2em] uppercase text-white/60">
+          Community
+        </span>
+        <h2 className="mt-2 font-display font-bold text-3xl sm:text-4xl 2xl:text-5xl">Join the Lyra Movement</h2>
+        <p className="mt-3 text-white/70 max-w-xl 2xl:max-w-2xl 2xl:text-lg mx-auto">
+          Connect with builders, holders, and partners shaping the future of everyday utility.
+        </p>
+        <div className="mt-8 2xl:mt-12 flex justify-center gap-4 2xl:gap-6">
+          {[Twitter, Send, MessageCircle].map((Icon, i) => (
+            <a
+              key={i}
+              href="#"
+              className="h-12 w-12 2xl:h-14 2xl:w-14 rounded-full bg-gray-800 hover:bg-gray-700 grid place-items-center transition"
+            >
+              <Icon className="h-5 w-5 2xl:h-6 2xl:w-6 text-white" />
+            </a>
+          ))}
+          {/* Additional icon */}
+          <a
+            href="#"
+            className="h-12 w-12 2xl:h-14 2xl:w-14 rounded-full bg-gray-800 hover:bg-gray-700 grid place-items-center transition"
+          >
+            <Send className="h-5 w-5 2xl:h-6 2xl:w-6 text-white" />
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
